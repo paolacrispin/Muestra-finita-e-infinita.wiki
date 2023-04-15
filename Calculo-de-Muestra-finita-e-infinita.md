@@ -11,4 +11,4 @@ Here, you will find essential information about my project **Muestra finita en i
 * a = Respuesta para continuar con el programa = string
 * calculo = formula = double
 ### STANDAR
-Solo letras para asignar varibles y palabras para el resultado final de alguna formulas
+_Solo letras para asignar varibles y palabras para el resultado final de alguna formula_
